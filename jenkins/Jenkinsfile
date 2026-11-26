@@ -5,12 +5,12 @@ pipeline{
     stages {
         stage ('Check') {
             steps {
-                echo 'Checking'
+                echo 'Checking from SCM'
             }
         }
         stage ('End check') {
             steps {
-                echo 'End checking'
+                echo 'End checking from SCM'
             }
         }
     }
