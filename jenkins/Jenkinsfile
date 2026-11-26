@@ -3,12 +3,12 @@ pipeline{
         label 'agent1'
     }
     stages {
-        stage 'Check' {
+        stage ('Check') {
             steps {
                 echo 'Checking'
             }
         }
-        stage 'End check' {
+        stage ('End check') {
             steps {
                 echo 'End checking'
             }
